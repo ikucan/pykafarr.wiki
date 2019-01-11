@@ -1,1 +1,2 @@
-Getting it
+#### Getting it
+''' conda install -c ikucan pykafarr```
